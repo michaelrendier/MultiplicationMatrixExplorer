@@ -13,4 +13,4 @@ One page per toolset in `toolsets/`: API-style (functions, parameters, returns, 
 | [03_treeaut.md](03_treeaut.md) | `toolsets/treeaut.py` | automorphisms of the depth-n binary tree; why x → a·x + b on ℤ/2ⁿ has power-of-two cycles | 2026-10-14 |
 | [04_closedform.md](04_closedform.md) | `toolsets/closedform.py` | the closed form for solutions of a·b ≡ N mod pᵏ, checked for every N and several primes | 2026-10-14 |
 
-Engine counterpart: `ValaQuenta/modules/addition_matrix/` (core: matrix, rotors, law, address). Paper: `FourthAgePapers/AdditionMatrixOrbits/`.
+Engine counterpart: `ValaQuenta/engines/number_theory_and_crypto/addition_matrix/` (core: matrix, rotors, law, address). Paper: `FourthAgePapers/AdditionMatrixOrbits/`.

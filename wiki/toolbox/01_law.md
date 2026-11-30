@@ -1,6 +1,6 @@
 # `toolsets/law.py` — the law of the factor search, and the address
 
-**Import:** `from toolsets.law import solution_count, address_profile, law_lines` · stdlib only · mirrors `ValaQuenta/modules/addition_matrix/maths.py` (a test compares them).
+**Import:** `from toolsets.law import solution_count, address_profile, law_lines` · stdlib only · mirrors `ValaQuenta/engines/number_theory_and_crypto/addition_matrix/maths.py` (a test compares them).
 
 | Function | Parameters | Returns |
 |---|---|---|

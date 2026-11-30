@@ -5,7 +5,7 @@
 ORCID: [0009-0007-7239-6760](https://orcid.org/0009-0007-7239-6760)
 
 This page names what the explorer does at its core, file by file, and where each part is also an engine
-(`ValaQuenta/modules/addition_matrix/`, v1.0). The explorer will keep receiving updates; new analysis goes in
+(`ValaQuenta/engines/number_theory_and_crypto/addition_matrix/`, v1.0). The explorer will keep receiving updates; new analysis goes in
 `toolsets/` with a page under `wiki/toolbox/`, and the core below stays small.
 
 ## 1. The addition matrix (`matrix_math.py`)

@@ -17,7 +17,7 @@ integer; the true factorisation into two n-digit numbers is exactly K = 0. The a
 unique among zero-overflow solutions and is NOT isolated: other solutions have small |K|.
 
 This is not a factoring method; the counts are the cost of the search it describes.
-Mirrors ValaQuenta/modules/addition_matrix/maths.py (the engine); tests cross-check the two.
+Mirrors ValaQuenta/engines/number_theory_and_crypto/addition_matrix/maths.py (the engine); tests cross-check the two.
 stdlib only.
 """
 from __future__ import annotations
