@@ -1,0 +1,2 @@
+# MultiplicationMatrixExplorer: what this repository's own code imports (tools/repo_venv.py, root environment versions)
+pillow>=13.0  # tested 13.0.0
