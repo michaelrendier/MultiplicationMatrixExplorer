@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "MultiplicationMatrixExplorer"
+license: GPL-3.0-only
+repository-code: "https://github.com/michaelrendier/MultiplicationMatrixExplorer"
+authors:
+  - family-names: Allison
+    given-names: Cody Michael
+    alias: Michael Rendier
+    email: the.wandering.god@gmail.com
+    orcid: "https://orcid.org/0009-0007-7239-6760"
+abstract: >-
+  Renamed from Multiplication Matrix *Animator* (2026-09-24) once the tool grew past playback into a live editing/exploration instrument — the name change tracks what the tool actually does now, not a rewrite.
